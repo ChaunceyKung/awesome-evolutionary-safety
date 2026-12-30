@@ -59,6 +59,7 @@ Self-improvement / self-evolution (capability side):
 - [Self-Improvements in Modern Agentic Systems: A Survey](https://arxiv.org/abs/2607.13104) — Ren et al., arXiv 2026. Unifies parameter updates and scaffold (prompt / memory / tool / control-logic) updates under a self-induced update operator.
 - [Self-Improvement of Large Language Models: A Technical Overview and Future Outlook](https://arxiv.org/abs/2603.25681) — Yang et al., TMLR 2026. Data acquisition / selection / optimization / inference refinement / self-evaluation loop.
 - [Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663) — Chen et al., arXiv 2026. Distinguishes bounded self-refinement from higher-order recursive loops; RSI terminology anchor.
+- [Diving into Reliable Self-Evolving Agents: A Survey](https://doi.org/10.20944/preprints202609.0913.v1) — Wang et al., Preprints.org 2026. Explains how testing both agent versions under the old and new criteria helps distinguish changes in behavior from evaluator drift.
 
 Agent / LLM safety (static-system side):
 

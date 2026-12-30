@@ -59,6 +59,7 @@
 - [Self-Improvements in Modern Agentic Systems: A Survey](https://arxiv.org/abs/2607.13104) — Ren 等，arXiv 2026。以统一的自诱导更新算子覆盖参数更新与脚手架（提示/记忆/工具/控制逻辑）更新。
 - [Self-Improvement of Large Language Models: A Technical Overview and Future Outlook](https://arxiv.org/abs/2603.25681) — Yang 等，TMLR 2026。数据获取/选择/优化/推理期精炼/自评估闭环。
 - [Recursive Self-Improvement in AI: From Bounded Self-Refinement to Autonomous Research Loops](https://arxiv.org/abs/2607.07663) — Chen 等，arXiv 2026。有界自精炼与高阶递归回路的区分；RSI 术语锚点。
+- [Diving into Reliable Self-Evolving Agents: A Survey](https://doi.org/10.20944/preprints202609.0913.v1) — Wang 等，Preprints.org 2026。讨论如何用新旧两套标准交叉评测更新前后的智能体，区分行为变化与评估标准漂移。
 
 智能体 / LLM 安全（静态系统侧）：
 
